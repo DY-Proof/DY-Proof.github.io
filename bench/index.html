@@ -10,21 +10,21 @@ if(t===d.getAttribute("data-edition")||document.prerendering)d.classList.add("dy
 </script>
 <script type="speculationrules">{"prefetch":[{"source":"list","urls":["/"],"eagerness":"eager"}],"prerender":[{"source":"list","urls":["/"],"eagerness":"moderate"}]}</script>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>DY PROOF · Bench — Find where your system breaks</title>
+<title>DY PROOF · Bench: Find where your system breaks</title>
 <meta name="description" content="Independent technology diagnostics. We determine the operating limits and failure boundaries of complex systems, and prove them with evidence you can reproduce.">
 <meta name="theme-color" content="#ffffff">
 <meta name="color-scheme" content="light">
 <link rel="canonical" href="https://dy-proof.github.io/bench/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="DY PROOF">
-<meta property="og:title" content="DY PROOF · Bench — the engineering reading. Find where your system breaks.">
+<meta property="og:title" content="DY PROOF · Bench: the engineering reading. Find where your system breaks.">
 <meta property="og:description" content="Independent technology diagnostics. The operating limits and failure boundaries of complex systems, located and proven with reproducible evidence.">
 <meta property="og:url" content="https://dy-proof.github.io/bench/">
 <meta property="og:image" content="https://dy-proof.github.io/bench/og.jpg">
 <meta property="og:image:type" content="image/jpeg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="DY PROOF — find where your system breaks, before production does. A terminal plot of latency crossing its failure boundary.">
+<meta property="og:image:alt" content="DY PROOF: find where your system breaks, before production does. A terminal plot of latency crossing its failure boundary.">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23fff'/%3E%3Crect x='.5' y='.5' width='31' height='31' fill='none' stroke='%23000'/%3E%3Ctext x='16' y='21' font-family='Helvetica,Arial' font-size='13' font-weight='700' fill='%23000' text-anchor='middle'%3EDY%3C/text%3E%3Crect x='22' y='6' width='3' height='3' fill='%23b3261e'/%3E%3C/svg%3E">
 <style>
@@ -449,12 +449,12 @@ html.dyk-cover .dyk-veil,html.dyk-in .dyk-veil{--dyk-vbg:#fff;--dyk-vfg:#000;--d
     <h1><span>Find where your system breaks.</span> <span>Before production does.</span></h1>
     <div class="grid">
       <div class="intro">
-        <p class="lead">We determine the operating limits, failure boundaries and technical constraints of complex systems — and prove them with evidence you can reproduce.</p>
+        <p class="lead">We determine the operating limits, failure boundaries and technical constraints of complex systems, and prove them with evidence you can reproduce.</p>
         <div class="acts">
           <a class="btn" href="mailto:connect@axonos.org?subject=Examination%20request" data-request="fb">Let&#8217;s DY it</a>
           <a class="more" href="#examination">How an examination runs</a>
         </div>
-        <p class="reading">READING: <b>BENCH</b> — FOR ENGINEERS. <a href="/" data-dyk="board">Turn to Board</a>, the reading for founders and investors.</p>
+        <p class="reading">READING: <b>BENCH</b> · FOR ENGINEERS. <a href="/" data-dyk="board">Turn to Board</a>, the reading for founders and investors.</p>
       </div>
       <dl class="spec" aria-label="Technical passport">
         <div><dt>DESIGNATION</dt><dd>DY PROOF</dd></div>
@@ -509,7 +509,7 @@ html.dyk-cover .dyk-veil,html.dyk-in .dyk-veil{--dyk-vbg:#fff;--dyk-vfg:#000;--d
     <div class="cols3 gap-l">
       <div><div class="glyph" aria-hidden="true">░░░░░░░░░░░░ STABLE</div><h3>It works.</h3>
         <p>Normal conditions. Latency is flat, queues stay empty, every request is answered inside its budget.</p>
-        <p class="sig">p99 flat · queue 0–1 · errors 0%</p></div>
+        <p class="sig">p99 flat · queue 0-1 · errors 0%</p></div>
       <div><div class="glyph" aria-hidden="true">▒▒▒▒▒▒▒▒▒▒▒▒ DEGRADED</div><h3>It degrades.</h3>
         <p>Concurrency, resource pressure and latency start to interact. The tail moves long before the average does.</p>
         <p class="sig">p99 rising · pools saturating · retries appear</p></div>
@@ -627,15 +627,15 @@ DETERMINISM ───────┘</pre>
       <li><span class="n">02</span><span class="nm">System Boundary Map<span>7 WORKING DAYS</span></span>
         <span class="q">How far can the whole system go, and what gives way first?</span>
         <span class="sc">Up to five critical workflows across all five dimensions. The operating envelope, workflow by workflow. One re-examination after your fix.</span>
-        <span class="pr"><b class="por">The envelope</b><a class="btn sm line" href="mailto:connect@axonos.org?subject=Examination%20request%20%E2%80%94%20System%20Boundary%20Map" data-request="map">Request</a></span></li>
-      <li><span class="n">03</span><span class="nm">Runtime Diagnostics<span>2–3 WEEKS</span></span>
+        <span class="pr"><b class="por">The envelope</b><a class="btn sm line" href="mailto:connect@axonos.org?subject=Examination%20request%3A%20System%20Boundary%20Map" data-request="map">Request</a></span></li>
+      <li><span class="n">03</span><span class="nm">Runtime Diagnostics<span>2-3 WEEKS</span></span>
         <span class="q">Why does it break, and does the fix really move the boundary?</span>
         <span class="sc">Scheduling, jitter and determinism. Mechanisms traced to their cause in code. Every fix verified by re-examination. The harness is yours, to run in your CI.</span>
-        <span class="pr"><b class="por">The cause, fixed</b><a class="btn sm line" href="mailto:connect@axonos.org?subject=Examination%20request%20%E2%80%94%20Runtime%20Diagnostics" data-request="rt">Request</a></span></li>
-      <li id="pre"><span class="n">—</span><span class="nm">Pre-investment examination<span>PRIVATE</span></span>
+        <span class="pr"><b class="por">The cause, fixed</b><a class="btn sm line" href="mailto:connect@axonos.org?subject=Examination%20request%3A%20Runtime%20Diagnostics" data-request="rt">Request</a></span></li>
+      <li id="pre"><span class="n">·</span><span class="nm">Pre-investment examination<span>PRIVATE</span></span>
         <span class="q">Where does the target&#8217;s system break, before capital depends on it?</span>
-        <span class="sc">Runtime evidence for a deal. Runs alongside DY Research due diligence — one scope, one report — or on its own.</span>
-        <span class="pr"><b class="w">Scoped with the deal</b><a class="btn sm line" href="mailto:connect@axonos.org?subject=Examination%20request%20%E2%80%94%20Pre-investment%20examination" data-request="dd">Request</a></span></li>
+        <span class="sc">Runtime evidence for a deal. Runs alongside DY Research due diligence (one scope, one report) or on its own.</span>
+        <span class="pr"><b class="w">Scoped with the deal</b><a class="btn sm line" href="mailto:connect@axonos.org?subject=Examination%20request%3A%20Pre-investment%20examination" data-request="dd">Request</a></span></li>
     </ol>
     <div class="fine">
       <p>Everything the 72-hour examination finds carries into the Boundary Map if you continue.</p>
@@ -668,7 +668,7 @@ DETERMINISM ───────┘</pre>
         <div class="rule" aria-hidden="true"></div>
         <p class="lead" style="margin-top:0">A technical system can look impressive while carrying an undiscovered operating boundary.</p>
         <p class="lead"><b>DY PROOF provides an independent technical examination before capital, deployment or acquisition depends on the system.</b></p>
-        <div class="acts"><a class="btn" href="mailto:connect@axonos.org?subject=Examination%20request%20%E2%80%94%20Pre-investment%20examination" data-request="dd">Request an examination</a></div>
+        <div class="acts"><a class="btn" href="mailto:connect@axonos.org?subject=Examination%20request%3A%20Pre-investment%20examination" data-request="dd">Request an examination</a></div>
         <p class="cap" style="margin-top:28px">Alongside DY Research due diligence, or on its own. The findings are technical; the investment decision stays yours.</p>
       </div>
     </div>
@@ -747,7 +747,7 @@ L1  INFRASTRUCTURE  AxonOS
     <h2>Let&#8217;s DY it.</h2>
     <div class="grid gap-l">
       <div class="body" style="grid-column:1/8">
-        <p class="lead" style="margin-top:0">Send one workflow. Get its boundary back in writing — before production finds it for you.</p>
+        <p class="lead" style="margin-top:0">Send one workflow. Get its boundary back in writing, before production finds it for you.</p>
         <div class="acts"><a class="btn" href="mailto:connect@axonos.org?subject=Examination%20request" data-request="fb">Request an examination</a><a class="more" href="#engagements">See the engagements</a></div>
       </div>
     </div>
@@ -950,7 +950,7 @@ L1  INFRASTRUCTURE  AxonOS
   if (document.fonts && document.fonts.ready) document.fonts.ready.then(start); else start();
 
   // ── the request sheet ────────────────────────────────────────────────
-  var TIERS = { fb: ["Failure Boundary", "72 hours"], map: ["System Boundary Map", "7 working days"], rt: ["Runtime Diagnostics", "2–3 weeks"], dd: ["Pre-investment examination", "scoped with the deal"] };
+  var TIERS = { fb: ["Failure Boundary", "72 hours"], map: ["System Boundary Map", "7 working days"], rt: ["Runtime Diagnostics", "2-3 weeks"], dd: ["Pre-investment examination", "scoped with the deal"] };
   var dlg = document.getElementById("req"), form = document.getElementById("req-form");
   function val(n) { var e = form.querySelector('input[name="' + n + '"]:checked') || form.querySelector('[name="' + n + '"]'); return e ? e.value : ""; }
   if (dlg && typeof dlg.showModal === "function") {
@@ -981,9 +981,9 @@ L1  INFRASTRUCTURE  AxonOS
     form.addEventListener("submit", function (e) {
       e.preventDefault();
       var t = TIERS[val("tier")] || TIERS.fb;
-      var body = ["Engagement: " + t[0] + " (" + t[1] + ")", "Examine: " + (val("what") || "—"), "Where I suspect it breaks: " + (val("question") || "—"),
-        "I am: " + val("role"), "Reply to: " + (val("email") || "—"), "", "Sent from dy-proof.github.io"].join("\n");
-      var subject = "Examination request — " + t[0];
+      var body = ["Engagement: " + t[0] + " (" + t[1] + ")", "Examine: " + (val("what") || "not given"), "Where I suspect it breaks: " + (val("question") || "not given"),
+        "I am: " + val("role"), "Reply to: " + (val("email") || "not given"), "", "Sent from dy-proof.github.io"].join("\n");
+      var subject = "Examination request: " + t[0];
       last = "To: connect@axonos.org\nSubject: " + subject + "\n\n" + body;
       window.location.href = "mailto:connect@axonos.org?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(body);
       sent.hidden = false;

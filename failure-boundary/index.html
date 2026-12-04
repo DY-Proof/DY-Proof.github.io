@@ -4,14 +4,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Failure Boundary — one execution path, examined in 72 hours · DY PROOF</title>
+<title>Failure Boundary: one execution path, examined in 72 hours · DY PROOF</title>
 <meta name="description" content="Send one critical execution path. We examine where its timing or determinism boundary actually fails, and return a written technical verdict with reproducible evidence within 72 hours. No meetings.">
 <meta name="theme-color" content="#ffffff">
 <meta name="color-scheme" content="light">
 <link rel="canonical" href="https://dy-proof.github.io/failure-boundary/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="DY PROOF">
-<meta property="og:title" content="Failure Boundary — send one critical execution path, get its boundary back in 72 hours">
+<meta property="og:title" content="Failure Boundary: send one critical execution path, get its boundary back in 72 hours">
 <meta property="og:description" content="Timing claims, scheduling, concurrency, jitter, determinism and unsafe boundaries on one path. A written verdict and evidence you can re-run. No meetings.">
 <meta property="og:url" content="https://dy-proof.github.io/failure-boundary/">
 <meta property="og:image" content="https://dy-proof.github.io/bench/og.jpg">
@@ -226,9 +226,9 @@ footer .base{font-family:var(--mono);font-size:11.5px;color:var(--ink-3)}
     <h1><span>Send us one critical execution path.</span><span>We find where its timing actually fails.</span></h1>
     <div class="grid">
       <div class="intro">
-        <p class="lead">We examine where the path&#8217;s timing or determinism boundary actually fails &#8212; and return a written technical verdict with evidence you can reproduce, within 72 hours. One agreed price. No meetings.</p>
+        <p class="lead">We examine where the path&#8217;s timing or determinism boundary actually fails, and return a written technical verdict with evidence you can reproduce, within 72 hours. One agreed price. No meetings.</p>
         <div class="acts">
-          <a class="btn" href="mailto:connect@axonos.org?subject=Failure%20Boundary%20%E2%80%94%20examination%20request&amp;body=Path%3A%20%28name%20and%20entry%20point%3A%20function%2C%20ISR%2C%20task%20or%20loop%29%0AClaim%3A%20%28the%20timing%20or%20determinism%20claim%20to%20examine%2C%20e.g.%20%22the%20control%20step%20completes%20within%20250%20%C2%B5s%20at%201%20kHz%22%29%0ACode%3A%20%28repository%20URL%20and%20commit%2C%20or%20how%20you%20will%20share%20it%29%0ATarget%3A%20%28CPU%20or%20MCU%20and%20clock%2C%20RTOS%20or%20executor%2C%20toolchain%2C%20build%20profile%29%0ATask%20set%3A%20%28periods%2C%20priorities%2C%20deadlines%2C%20execution-time%20budgets%20or%20measurements%2C%20if%20any%29%0AEvidence%20you%20already%20have%3A%20%28measurements%2C%20traces%2C%20CI%20logs%3B%20optional%29%0APayment%3A%20%28bank%20transfer%20/%20DOGE%29%0AInvoice%20to%3A%20%28legal%20name%2C%20address%2C%20tax%20ID%20if%20needed%29%0ANDA%3A%20%28attach%20yours%20if%20you%20need%20one%29%0A">Start an examination</a>
+          <a class="btn" href="mailto:connect@axonos.org?subject=Failure%20Boundary%20examination%20request&amp;body=Path%3A%20%28name%20and%20entry%20point%3A%20function%2C%20ISR%2C%20task%20or%20loop%29%0AClaim%3A%20%28the%20timing%20or%20determinism%20claim%20to%20examine%2C%20e.g.%20%22the%20control%20step%20completes%20within%20250%20%C2%B5s%20at%201%20kHz%22%29%0ACode%3A%20%28repository%20URL%20and%20commit%2C%20or%20how%20you%20will%20share%20it%29%0ATarget%3A%20%28CPU%20or%20MCU%20and%20clock%2C%20RTOS%20or%20executor%2C%20toolchain%2C%20build%20profile%29%0ATask%20set%3A%20%28periods%2C%20priorities%2C%20deadlines%2C%20execution-time%20budgets%20or%20measurements%2C%20if%20any%29%0AEvidence%20you%20already%20have%3A%20%28measurements%2C%20traces%2C%20CI%20logs%3B%20optional%29%0APayment%3A%20%28bank%20transfer%20/%20DOGE%29%0AInvoice%20to%3A%20%28legal%20name%2C%20address%2C%20tax%20ID%20if%20needed%29%0ANDA%3A%20%28attach%20yours%20if%20you%20need%20one%29%0A">Start an examination</a>
           <button class="textbtn" type="button" data-copy="intake">Copy the intake</button>
         </div>
         <p class="live" aria-live="polite" data-live></p>
@@ -253,7 +253,7 @@ footer .base{font-family:var(--mono);font-size:11.5px;color:var(--ink-3)}
     <div class="body">
       <h2>For code that has to finish on time.</h2>
       <dl class="reg">
-        <div><dt>Brain–computer interfaces</dt><dd>Acquisition, timestamping, decode and feedback paths.</dd></div>
+        <div><dt>Brain-computer interfaces</dt><dd>Acquisition, timestamping, decode and feedback paths.</dd></div>
         <div><dt>Robotics</dt><dd>Control loops, runtimes and schedulers, sensor fusion.</dd></div>
         <div><dt>Medical and safety-relevant devices</dt><dd>The path a timing claim in your documentation depends on.</dd></div>
         <div><dt>Embedded Rust and C</dt><dd>no_std, RTIC, Embassy, FreeRTOS, Zephyr, bare metal.</dd></div>
@@ -273,7 +273,7 @@ footer .base{font-family:var(--mono);font-size:11.5px;color:var(--ink-3)}
       <h2>The boundary is a number. It is rarely the obvious one.</h2>
       <p class="lead">Two tasks, fixed priority, preemptive. How far can the lower-priority task&#8217;s execution time grow before it misses its deadline?</p>
       <figure class="fig" style="margin-left:0;margin-right:0">
-        <div class="fig-h"><span><b>Worked example</b> &#8212; response-time analysis</span><span>illustrative, not a client result</span></div>
+        <div class="fig-h"><span><b>Worked example</b> · response-time analysis</span><span>illustrative, not a client result</span></div>
         <div class="term" tabindex="0" aria-label="Response-time table for task B">
 <pre><span class="d">task A   C 100 µs   T  400 µs   D  400 µs   higher priority</span>
 <span class="d">task B   C   ?      T 1000 µs   D 1000 µs   lower priority</span>
@@ -288,7 +288,7 @@ footer .base{font-family:var(--mono);font-size:11.5px;color:var(--ink-3)}
         </div>
         <div class="verdictline">
           <div><span class="k">U ≤ 1 admits B up to</span><span class="v num">750 µs</span><span class="n">Misses: response 1050 µs</span></div>
-          <div><span class="k">Liu–Layland admits B up to</span><span class="v num">578 µs</span><span class="n">Safe, and 122 µs left unused</span></div>
+          <div><span class="k">Liu-Layland admits B up to</span><span class="v num">578 µs</span><span class="n">Safe, and 122 µs left unused</span></div>
           <div class="at"><span class="k">Exact analysis</span><span class="v num">700 µs</span><span class="n">At 701 µs the deadline is missed</span></div>
         </div>
       </figure>
@@ -360,7 +360,7 @@ Payment: (bank transfer / DOGE)
 Invoice to: (legal name, address, tax ID if needed)
 NDA: (attach yours if you need one)</pre>
       </div>
-      <div class="acts"><a class="btn" href="mailto:connect@axonos.org?subject=Failure%20Boundary%20%E2%80%94%20examination%20request&amp;body=Path%3A%20%28name%20and%20entry%20point%3A%20function%2C%20ISR%2C%20task%20or%20loop%29%0AClaim%3A%20%28the%20timing%20or%20determinism%20claim%20to%20examine%2C%20e.g.%20%22the%20control%20step%20completes%20within%20250%20%C2%B5s%20at%201%20kHz%22%29%0ACode%3A%20%28repository%20URL%20and%20commit%2C%20or%20how%20you%20will%20share%20it%29%0ATarget%3A%20%28CPU%20or%20MCU%20and%20clock%2C%20RTOS%20or%20executor%2C%20toolchain%2C%20build%20profile%29%0ATask%20set%3A%20%28periods%2C%20priorities%2C%20deadlines%2C%20execution-time%20budgets%20or%20measurements%2C%20if%20any%29%0AEvidence%20you%20already%20have%3A%20%28measurements%2C%20traces%2C%20CI%20logs%3B%20optional%29%0APayment%3A%20%28bank%20transfer%20/%20DOGE%29%0AInvoice%20to%3A%20%28legal%20name%2C%20address%2C%20tax%20ID%20if%20needed%29%0ANDA%3A%20%28attach%20yours%20if%20you%20need%20one%29%0A">Email the intake</a><span class="cap">Opens your mail app with the intake filled in.</span></div>
+      <div class="acts"><a class="btn" href="mailto:connect@axonos.org?subject=Failure%20Boundary%20examination%20request&amp;body=Path%3A%20%28name%20and%20entry%20point%3A%20function%2C%20ISR%2C%20task%20or%20loop%29%0AClaim%3A%20%28the%20timing%20or%20determinism%20claim%20to%20examine%2C%20e.g.%20%22the%20control%20step%20completes%20within%20250%20%C2%B5s%20at%201%20kHz%22%29%0ACode%3A%20%28repository%20URL%20and%20commit%2C%20or%20how%20you%20will%20share%20it%29%0ATarget%3A%20%28CPU%20or%20MCU%20and%20clock%2C%20RTOS%20or%20executor%2C%20toolchain%2C%20build%20profile%29%0ATask%20set%3A%20%28periods%2C%20priorities%2C%20deadlines%2C%20execution-time%20budgets%20or%20measurements%2C%20if%20any%29%0AEvidence%20you%20already%20have%3A%20%28measurements%2C%20traces%2C%20CI%20logs%3B%20optional%29%0APayment%3A%20%28bank%20transfer%20/%20DOGE%29%0AInvoice%20to%3A%20%28legal%20name%2C%20address%2C%20tax%20ID%20if%20needed%29%0ANDA%3A%20%28attach%20yours%20if%20you%20need%20one%29%0A">Email the intake</a><span class="cap">Opens your mail app with the intake filled in.</span></div>
     </div>
   </div>
 </section>
@@ -416,7 +416,7 @@ NDA: (attach yours if you need one)</pre>
     <div class="body">
       <h2>Which path should we examine?</h2>
       <p class="lead">Send the path and the claim. The scope and the invoice come back in writing within 12 hours.</p>
-      <div class="acts"><a class="btn" href="mailto:connect@axonos.org?subject=Failure%20Boundary%20%E2%80%94%20examination%20request&amp;body=Path%3A%20%28name%20and%20entry%20point%3A%20function%2C%20ISR%2C%20task%20or%20loop%29%0AClaim%3A%20%28the%20timing%20or%20determinism%20claim%20to%20examine%2C%20e.g.%20%22the%20control%20step%20completes%20within%20250%20%C2%B5s%20at%201%20kHz%22%29%0ACode%3A%20%28repository%20URL%20and%20commit%2C%20or%20how%20you%20will%20share%20it%29%0ATarget%3A%20%28CPU%20or%20MCU%20and%20clock%2C%20RTOS%20or%20executor%2C%20toolchain%2C%20build%20profile%29%0ATask%20set%3A%20%28periods%2C%20priorities%2C%20deadlines%2C%20execution-time%20budgets%20or%20measurements%2C%20if%20any%29%0AEvidence%20you%20already%20have%3A%20%28measurements%2C%20traces%2C%20CI%20logs%3B%20optional%29%0APayment%3A%20%28bank%20transfer%20/%20DOGE%29%0AInvoice%20to%3A%20%28legal%20name%2C%20address%2C%20tax%20ID%20if%20needed%29%0ANDA%3A%20%28attach%20yours%20if%20you%20need%20one%29%0A">Start an examination</a><a href="/">The full DY PROOF site</a></div>
+      <div class="acts"><a class="btn" href="mailto:connect@axonos.org?subject=Failure%20Boundary%20examination%20request&amp;body=Path%3A%20%28name%20and%20entry%20point%3A%20function%2C%20ISR%2C%20task%20or%20loop%29%0AClaim%3A%20%28the%20timing%20or%20determinism%20claim%20to%20examine%2C%20e.g.%20%22the%20control%20step%20completes%20within%20250%20%C2%B5s%20at%201%20kHz%22%29%0ACode%3A%20%28repository%20URL%20and%20commit%2C%20or%20how%20you%20will%20share%20it%29%0ATarget%3A%20%28CPU%20or%20MCU%20and%20clock%2C%20RTOS%20or%20executor%2C%20toolchain%2C%20build%20profile%29%0ATask%20set%3A%20%28periods%2C%20priorities%2C%20deadlines%2C%20execution-time%20budgets%20or%20measurements%2C%20if%20any%29%0AEvidence%20you%20already%20have%3A%20%28measurements%2C%20traces%2C%20CI%20logs%3B%20optional%29%0APayment%3A%20%28bank%20transfer%20/%20DOGE%29%0AInvoice%20to%3A%20%28legal%20name%2C%20address%2C%20tax%20ID%20if%20needed%29%0ANDA%3A%20%28attach%20yours%20if%20you%20need%20one%29%0A">Start an examination</a><a href="/">The full DY PROOF site</a></div>
     </div>
   </div>
 </section>
@@ -458,7 +458,7 @@ NDA: (attach yours if you need one)</pre>
   document.querySelectorAll("[data-copy]").forEach(function (b) {
     b.addEventListener("click", function () {
       var what = b.getAttribute("data-copy");
-      if (what === "intake" && intake) copy("To: connect@axonos.org\nSubject: Failure Boundary — examination request\n\n" + intake.textContent, "Intake copied. Paste it into an email to connect@axonos.org.", b);
+      if (what === "intake" && intake) copy("To: connect@axonos.org\nSubject: Failure Boundary examination request\n\n" + intake.textContent, "Intake copied. Paste it into an email to connect@axonos.org.", b);
     });
   });
 })();
